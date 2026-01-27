@@ -1,0 +1,8 @@
+[submodule "drafting"]
+	path = drafting
+	url = https://codeberg.org/ptm-tm/drafting.git
+	branch = main
+[submodule "Thread"]
+	path = Thread
+	url = https://codeberg.org/ptm-tm/Thread.git
+	branch = master
